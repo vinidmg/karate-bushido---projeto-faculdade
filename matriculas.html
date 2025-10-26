@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Karatê Bushido Curitiba | Transformando Vidas pelo Esporte</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    </head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>KARATÊ BUSHIDO</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">O Projeto</a></li>
+                <li><a href="matriculas.html">Matrículas</a></li>
+                <li><a href="apoio.html" class="cta-apoio">Apoie a Causa</a></li> 
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="container"> 
+        
+        <section id="avisos" class="content-block">
+            <h2>Pré-Inscrição 2025: Dê o Primeiro Passo</h2>
+            <p>O Projeto Karatê Bushido oferece aulas gratuitas para crianças e adolescentes. Preencha o formulário abaixo para entrar na fila de espera. Entraremos em contato para confirmar a vaga e solicitar os documentos oficiais.</p>
+            
+            <h3>Requisitos Básicos</h3>
+            <ul>
+                <li>Idade entre 6 e 17 anos.</li>
+                <li>Frequência escolar obrigatória.</li>
+                <li>Compromisso com o Código Bushido (Disciplina e Respeito).</li>
+            </ul>
+        </section>
+
+        <section id="formulario-inscricao" class="content-block">
+            <h3>Formulário de Pré-Inscrição</h3>
+
+            <form action="processa_inscricao.php" method="POST" class="form-container">
+                
+                <fieldset class="form-group">
+                    <legend>Dados do Aluno</legend>
+                    
+                    <label for="nome_aluno">Nome Completo:</label>
+                    <input type="text" id="nome_aluno" name="nome_aluno" >
+                    
+                    <label for="data_nasc">Data de Nascimento:</label>
+                    <input type="date" id="data_nasc" name="data_nasc" >
+                    
+                    <label for="endereco">Endereço Completo:</label>
+                    <input type="text" id="endereco" name="endereco" >
+
+                    <label for="escola">Escola onde estuda:</label>
+                    <input type="text" id="escola" name="escola" >
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <legend>Dados do Responsável Legal</legend>
+                    
+                    <label for="nome_responsavel">Nome Completo do Responsável:</label>
+                    <input type="text" id="nome_responsavel" name="nome_responsavel" >
+                    
+                    <label for="telefone">Telefone (WhatsApp):</label>
+                    <input type="tel" id="telefone" name="telefone" pattern="[0-9]{10,11}" placeholder="Ex: 41999999999" >
+                    
+                    <label for="email_responsavel">E-mail para Contato:</label>
+                    <input type="email" id="email_responsavel" name="email_responsavel" >
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <legend>Informações Adicionais</legend>
+
+                    <label for="observacoes">Observações (Problemas de saúde, horários, etc.):</label>
+                    <textarea id="observacoes" name="observacoes" rows="4"></textarea>
+
+                    <div class="consentimento">
+                        <input type="checkbox" id="consentimento" name="consentimento" >
+                        <label for="consentimento">Declaro que as informações acima são verdadeiras e estou ciente que a vaga depende da disponibilidade do Projeto Bushido.</label>
+                    </div>
+                </fieldset>
+                
+                <button type="submit" class="btn-submit dev-alert-submit">Enviar Pré-Inscrição</button>
+            </form>
+        </section>
+        
+	<section class="final-cta content-block">
+	    <h2>Dúvidas sobre o processo de matrícula?</h2>
+
+    
+	    <a href="#contato" class="btn-cta secondary dev-alert">Falar com o Projeto (WhatsApp)</a> 
+    
+	    <a href="index.html" class="btn-cta primary">Voltar à Página Inicial</a>
+	</section>
+
+    </main>
+
+    <footer id="contato">
+        <div class="footer-info">
+            <p>Rua Desembargador Ermelino de Leão - Curitiba, PR</p>
+            <p>Email: contato@karatebushido.org</p>
+        </div>
+        <div class="footer-social">
+            </div>
+        <p class="copyright">&copy; 2025 Projeto Karatê Bushido. Desenvolvido por Vinicius de Morais Garcia</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+    </body>
+</html>

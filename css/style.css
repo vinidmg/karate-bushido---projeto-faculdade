@@ -1,0 +1,345 @@
+/* ========================================================================= */
+/* 1. VARIÁVEIS, RESET BÁSICO E TIPOGRAFIA */
+/* ========================================================================= */
+
+:root {
+    --cor-principal: #333333;
+    --cor-secundaria: #B22222; 
+    --cor-fundo-claro: #F8F8F8;
+    --cor-texto-claro: #FFFFFF;
+    --cor-texto-escuro: #444444;
+    --cor-borda: #DDDDDD;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif; 
+    line-height: 1.6;
+    color: var(--cor-texto-escuro);
+    background-color: var(--cor-texto-claro); 
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: var(--cor-principal);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--cor-secundaria);
+}
+
+ul {
+    list-style: none;
+}
+
+/* ========================================================================= */
+/* 2. CABEÇALHO E NAVEGAÇÃO (HEADER & NAV) */
+/* ========================================================================= */
+
+header {
+    background-color: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+header .logo h1 {
+    font-size: 1.8rem;
+    color: var(--cor-texto-claro);
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: var(--cor-texto-claro);
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li.active a {
+    background-color: var(--cor-secundaria);
+}
+
+/* Link de Destaque na Navegação ("Apoie a Causa") */
+.cta-link {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto-claro) !important;
+    padding: 8px 15px !important;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.cta-link:hover {
+    background-color: #8B0000; 
+}
+
+
+/* ========================================================================= */
+/* 3. ESTRUTURA DE CONTEÚDO (PADRÃO PARA TODAS AS PÁGINAS) */
+/* ========================================================================= */
+
+.content-block {
+    padding: 60px 0;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+/* Títulos de Primeira Nível (H2) */
+.content-block h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 35px;
+    color: var(--cor-principal);
+    font-weight: 700;
+}
+
+/* Títulos de Segundo Nível (H3) */
+.content-block h3 {
+    font-size: 1.8rem;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: var(--cor-secundaria);
+    border-left: 5px solid var(--cor-secundaria);
+    padding-left: 15px;
+}
+
+.content-block p, .content-block ul {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Estilo para lista de ODS ou Requisitos */
+.content-block ul li {
+    margin-left: 30px;
+    list-style: disc;
+    margin-bottom: 8px;
+}
+
+
+/* ========================================================================= */
+/* 4. BOTÕES E CHAMADAS PARA AÇÃO (CTAs) */
+/* ========================================================================= */
+
+.btn-cta {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 10px 10px 0 0;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    border: 2px solid transparent; 
+}
+
+/* Botão Primário  */
+.btn-cta.primary {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto-claro);
+    border-color: var(--cor-secundaria);
+}
+
+.btn-cta.primary:hover {
+    background-color: #8B0000; 
+    border-color: #8B0000; 
+    transform: translateY(-2px);
+}
+
+/* Botão Secundário */
+.btn-cta.secondary {
+    background-color: transparent;
+    color: var(--cor-principal);
+    border-color: var(--cor-principal);
+}
+
+.btn-cta.secondary:hover {
+    background-color: var(--cor-principal);
+    color: var(--cor-texto-claro);
+    transform: translateY(-2px);
+}
+
+/* Seção Final CTA*/
+.final-cta {
+    text-align: center;
+    padding: 40px 5%;
+    background-color: var(--cor-secundaria);
+}
+
+.final-cta h2, .final-cta h3 {
+    color: var(--cor-texto-claro);
+    margin-bottom: 20px;
+    border: none;
+    padding-left: 0;
+}
+
+.final-cta .btn-cta.primary { /* Invertendo cores para fundo escuro */
+    background-color: var(--cor-texto-claro);
+    color: var(--cor-secundaria);
+    border-color: var(--cor-texto-claro);
+}
+
+.final-cta .btn-cta.secondary { /* Invertendo cores para fundo escuro */
+    background-color: transparent;
+    color: var(--cor-texto-claro);
+    border-color: var(--cor-texto-claro);
+}
+
+/* ========================================================================= */
+/* 5. ESTILOS ESPECÍFICOS (Reaproveitamento de classes) */
+/* ========================================================================= */
+
+/* --- FORMULÁRIOS (matriculas.html) --- */
+.form-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    background-color: var(--cor-fundo-claro);
+}
+
+.form-group {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+}
+
+.form-group legend {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--cor-principal);
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--cor-principal);
+}
+
+input[type="text"],
+input[type="date"],
+input[type="tel"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.consentimento {
+    margin-top: 20px;
+}
+
+.btn-submit {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+/* --- DOACAO / APOIO (apoio.html) --- */
+
+.doacao-opcoes, .parceria-beneficios {
+    background-color: var(--cor-fundo-claro);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 6px;
+    border-left: 5px solid var(--cor-secundaria); 
+}
+
+.doacao-opcoes h4 {
+    color: var(--cor-principal);
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.pix-area {
+    text-align: center;
+    padding: 20px;
+    border: 1px dashed #ccc;
+    margin-top: 15px;
+}
+
+.qrcode-placeholder {
+    max-width: 150px; /* Tamanho do QR Code */
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* ========================================================================= */
+/* 6. RODAPÉ (FOOTER) */
+/* ========================================================================= */
+
+footer {
+    background-color: var(--cor-principal);
+    color: var(--cor-fundo-claro);
+    padding: 30px 5%;
+    text-align: center;
+}
+
+footer a {
+    color: var(--cor-secundaria);
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 0.8rem;
+}
+
+/* ========================================================================= */
+/* 7. RESPONSIVIDADE (MEDIA QUERIES) */
+/* ========================================================================= */
+
+@media (max-width: 992px) {
+    .content-block h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        margin-top: 15px;
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn-cta {
+        display: block;
+        margin: 10px 0;
+    }
+}
